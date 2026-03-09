@@ -75,7 +75,7 @@ body {
 
 .logo-img {
     max-width: 100%;
-    width: 180px;
+    width: 160px;
     height: auto;
 }
 
@@ -93,10 +93,15 @@ body {
 
 .logo-svg {
     flex-shrink: 0;
+    width: 36px;
+    height: 36px;
 }
 
 .logo-text {
     font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
     font-weight: 600;
     color: var(--text-primary);
     white-space: nowrap;

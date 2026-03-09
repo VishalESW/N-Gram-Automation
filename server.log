@@ -17,3 +17,46 @@ Press CTRL+C to quit
  * Debugger is active!
  * Debugger PIN: 138-345-447
 127.0.0.1 - - [09/Mar/2026 18:09:11] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Mar/2026 18:13:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Mar/2026 18:13:49] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [09/Mar/2026 18:13:49] "GET /static/script.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Mar/2026 18:13:49] "GET /archive HTTP/1.1" 200 -
+DEBUG: Detected file type: excel
+C:\Users\drash\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.7_qbz5n2kfra8p0\LocalCache\local-packages\Python37\site-packages\openpyxl\styles\stylesheet.py:226: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+ * Detected change in 'C:\\Users\\drash\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.7_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python37\\site-packages\\openpyxl\\styles\\stylesheet.py', reloading
+DEBUG: Successfully read as Excel file with openpyxl
+DEBUG: Original columns: ['Start Date', 'End Date', 'Portfolio name', 'Currency', 'Campaign Name', 'Ad Group Name', 'Retailer', 'Country', 'Targeting', 'Match Type', 'Customer Search Term', 'Impressions', 'Clicks', 'Click-Thru Rate (CTR)', 'Cost Per Click (CPC)', 'Spend', '7 Day Total Sales ', 'Total Advertising Cost of Sales (ACOS) ', 'Total Return on Advertising Spend (ROAS)', '7 Day Total Orders (#)', '7 Day Total Units (#)', '7 Day Conversion Rate', '7 Day Advertised SKU Units (#)', '7 Day Other SKU Units (#)', '7 Day Advertised SKU Sales ', '7 Day Other SKU Sales ']
+DEBUG: Standardized columns: ['date', 'End Date', 'portfolio', 'currency', 'campaign', 'ad_group', 'Retailer', 'Country', 'targeting', 'match_type', 'search_term', 'impressions', 'clicks', 'ctr', 'cpc', 'spend', 'sales', 'Total Advertising Cost of Sales (ACOS) ', 'roas', 'orders', 'units', 'conversion_rate', '7 Day Advertised SKU Units (#)', '7 Day Other SKU Units (#)', '7 Day Advertised SKU Sales ', '7 Day Other SKU Sales ']
+DEBUG: Spend column selected: 15
+DEBUG: Sales column selected: 16
+DEBUG: Spend sample BEFORE conversion: [1.2, 0.4, 1.26]
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 138-345-447
+DEBUG: Detected file type: excel
+C:\Users\drash\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.7_qbz5n2kfra8p0\LocalCache\local-packages\Python37\site-packages\openpyxl\styles\stylesheet.py:226: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+DEBUG: Successfully read as Excel file with openpyxl
+DEBUG: Original columns: ['Start Date', 'End Date', 'Portfolio name', 'Currency', 'Campaign Name', 'Ad Group Name', 'Retailer', 'Country', 'Targeting', 'Match Type', 'Customer Search Term', 'Impressions', 'Clicks', 'Click-Thru Rate (CTR)', 'Cost Per Click (CPC)', 'Spend', '7 Day Total Sales ', 'Total Advertising Cost of Sales (ACOS) ', 'Total Return on Advertising Spend (ROAS)', '7 Day Total Orders (#)', '7 Day Total Units (#)', '7 Day Conversion Rate', '7 Day Advertised SKU Units (#)', '7 Day Other SKU Units (#)', '7 Day Advertised SKU Sales ', '7 Day Other SKU Sales ']
+DEBUG: Standardized columns: ['date', 'End Date', 'portfolio', 'currency', 'campaign', 'ad_group', 'Retailer', 'Country', 'targeting', 'match_type', 'search_term', 'impressions', 'clicks', 'ctr', 'cpc', 'spend', 'sales', 'Total Advertising Cost of Sales (ACOS) ', 'roas', 'orders', 'units', 'conversion_rate', '7 Day Advertised SKU Units (#)', '7 Day Other SKU Units (#)', '7 Day Advertised SKU Sales ', '7 Day Other SKU Sales ']
+DEBUG: Spend column selected: 15
+DEBUG: Sales column selected: 16
+DEBUG: Spend sample BEFORE conversion: [1.2, 0.4, 1.26]
+DEBUG: Spend sample AFTER conversion: [1.2, 0.4, 1.26]
+DEBUG: Total spend: 1242.04
+127.0.0.1 - - [09/Mar/2026 18:14:03] "POST /upload HTTP/1.1" 200 -
+127.0.0.1 - - [09/Mar/2026 18:16:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Mar/2026 18:16:46] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [09/Mar/2026 18:16:46] "GET /static/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Mar/2026 18:16:47] "GET /archive HTTP/1.1" 200 -
+DEBUG: Detected file type: excel
+DEBUG: Successfully read as Excel file with openpyxl
+DEBUG: Original columns: ['Start Date', 'End Date', 'Portfolio name', 'Currency', 'Campaign Name', 'Ad Group Name', 'Retailer', 'Country', 'Targeting', 'Match Type', 'Customer Search Term', 'Impressions', 'Clicks', 'Click-Thru Rate (CTR)', 'Cost Per Click (CPC)', 'Spend', '7 Day Total Sales ', 'Total Advertising Cost of Sales (ACOS) ', 'Total Return on Advertising Spend (ROAS)', '7 Day Total Orders (#)', '7 Day Total Units (#)', '7 Day Conversion Rate', '7 Day Advertised SKU Units (#)', '7 Day Other SKU Units (#)', '7 Day Advertised SKU Sales ', '7 Day Other SKU Sales ']
+DEBUG: Standardized columns: ['date', 'End Date', 'portfolio', 'currency', 'campaign', 'ad_group', 'Retailer', 'Country', 'targeting', 'match_type', 'search_term', 'impressions', 'clicks', 'ctr', 'cpc', 'spend', 'sales', 'Total Advertising Cost of Sales (ACOS) ', 'roas', 'orders', 'units', 'conversion_rate', '7 Day Advertised SKU Units (#)', '7 Day Other SKU Units (#)', '7 Day Advertised SKU Sales ', '7 Day Other SKU Sales ']
+DEBUG: Spend column selected: 15
+DEBUG: Sales column selected: 16
+DEBUG: Spend sample BEFORE conversion: [1.2, 0.4, 1.26]
+DEBUG: Spend sample AFTER conversion: [1.2, 0.4, 1.26]
+DEBUG: Total spend: 1242.04
+127.0.0.1 - - [09/Mar/2026 18:16:57] "POST /upload HTTP/1.1" 200 -
