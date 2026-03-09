@@ -167,8 +167,10 @@ function handleFileSelect(e) {
 
 function handleFile(file) {
     // Validate file type
-    if (!file.name.toLowerCase().endsWith('.csv')) {
-        showError('Please upload a CSV file.');
+    const validExtensions = ['.csv', '.xlsx', '.xls'];
+    const fileExt = file.name.substring(file.name.lastIndexOf('.')).toLowerCase();
+    if (!validExtensions.includes(fileExt)) {
+        showError('Please upload a CSV or Excel file.');
         return;
     }
 
